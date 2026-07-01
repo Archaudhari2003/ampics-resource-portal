@@ -1,0 +1,9 @@
+1. in resources page upgrade preview page (make it google preview style)
+when preview file is open the backgrouund looks blur and transparent 
+2. Footer social links add functionality 
+3. in resources page add other sections for other random files related to subjects 
+4. Preview Fallback: In your previewFile function, you have a clever fallback for .docx and .pptx using Google’s GView.
+   I recommend adding a "Check your pop-up blocker" message or a direct link if the iframe fails to load. 
+
+
+

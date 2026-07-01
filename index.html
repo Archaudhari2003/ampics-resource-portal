@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AMPICS Resource Portal</title>
+
+<meta name="description" content="AMPICS Ganpat University resource portal for BCA & MCA students">
+<meta name="keywords" content="AMPICS, Ganpat University, BCA notes, MCA resources">
+<meta name="author" content="Your Name">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="icon" href="guni-logo.png">
+<link rel="stylesheet" href="index-style.css">
+</head>
+
+<body>
+
+<!-- SAME HEADER -->
+<header class="top-header">
+    <div class="header-row">
+
+        <!-- Left: Ganpat Icon -->
+        <img src="guni-logo.png" alt="Ganpat Logo" class="logo left-logo">
+
+        <!-- University Name -->
+        <div class="uni-text">
+            <h2>
+                Ganpat <br> 
+               <span class="uni-sub">University</span>
+            </h2>
+            <p class="tagline">|| विद्यया समाजोकर्ष ||</p>
+        </div>
+
+        <!-- Divider -->
+         <div class="divider"></div>
+
+        <!-- Centre of Excellence -->
+        <div class="coe-text">
+            <strong>CENTRE OF EXCELLENCE</strong>
+
+            <div class="gov-line">
+                <img src="ashoka-emblem.png" alt="State Emblem" class="ashoka-icon">
+                <div class="gov-text">
+                    <span>Notified</span>
+                    <span>By Government of Gujarat</span>
+                </div>
+            </div>    
+
+            </div>
+
+        <!-- NAAC Logo -->
+        <img src="naac-grade-a.png" alt="NAAC Grade A" class="logo right-logo">
+
+    </div>
+
+    <h1>A.M. Patel Institute of Computer Studies (AMPICS)</h1>
+    <p class="motto">Knowledge • Discipline • Excellence</p>
+</header>
+
+
+
+<nav class="navbar" aria-label="Main Navigation">
+    <div class="nav-left">
+        <button class="menu-toggle" onclick="toggleMenu()">
+        <span class="material-symbols-rounded">menu</span>
+        </button>
+
+        <a href="index.html" class="active"><span class="material-symbols-rounded">home</span> Home</a>
+        <a href="#"><span class="material-symbols-rounded">info</span> About</a>
+        <a href="#"><span class="material-symbols-rounded">mail</span> Contact</a>
+        <a href="Resources.html"><span class="material-symbols-rounded">library_books</span> Resources</a>
+    </div>
+
+    <!-- <div class="nav-right"> -->
+        <!-- <input type="text" id="search" placeholder="Search subject..."> -->
+    <!-- </div> -->
+</nav>
+
+<section class="hero">
+    <h2>Welcome to AMPICS Resource Portal</h2>
+    <p>Access semester-wise study materials and notes.</p>
+    <a class="hero-btn" href="Resources.html">Explore Resources</a>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h3>About Institute</h3>
+        <p>Quality computer education with modern infrastructure.</p>
+    </div>
+
+    <div class="card">
+        <h3><span class="material-symbols-rounded">school</span> Courses Offered</h3>
+        <ul>
+            <li>BCA (Hons.)</li>
+            <li>BCA AI+ML</li>
+            <li>BCA Cyber Security</li>
+            <li>MCA</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Facilities</h3>
+        <p>Smart classrooms, digital library & Wi-Fi campus.</p>
+    </div>
+</section>
+
+<footer class="uni-footer">
+
+  <div class="footer-container">
+
+    <div class="footer-col">
+      <h3>AMPICS</h3>
+      <p>A.M. Patel Institute of Computer Studies</p>
+      <p>Ganpat University, Gujarat, India</p>
+
+      <div class="footer-contact">
+
+        <!-- Phone -->
+        <p>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.24c1.1.37 2.3.56 3.6.56a1 1 0 011 1V21a1 1 0 01-1 1C10.3 22 2 13.7 2 3a1 1 0 011-1h3.5a1 1 0 011 1c0 1.3.2 2.5.56 3.6a1 1 0 01-.25 1L6.6 10.8z"/>
+          </svg>
+          +91 98765 43210
+        </p>
+
+        <!-- WhatsApp -->
+        <p>
+          <svg width="16" height="16" viewBox="0 0 32 32" fill="currentColor">
+            <path d="M16 .4C7.2.4.1 7.5.1 16.3c0 2.9.8 5.6 2.1 8L0 32l7.9-2.1c2.3 1.2 5 1.9 7.9 1.9 8.8 0 15.9-7.1 15.9-15.9S24.8.4 16 .4zm0 29c-2.6 0-5.1-.7-7.2-2l-.5-.3-4.7 1.2 1.3-4.6-.3-.5c-1.4-2.2-2.1-4.7-2.1-7.3C2.5 8.6 8.7 2.4 16 2.4S29.5 8.6 29.5 16 23.3 29.4 16 29.4zm7.4-10.8c-.4-.2-2.3-1.1-2.7-1.2-.4-.1-.6-.2-.9.2-.2.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.6-.6.2-.2.2-.4.3-.6.1-.2 0-.5 0-.7 0-.2-.9-2.2-1.2-3-.3-.8-.6-.7-.9-.7h-.8c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 3s1.3 3.6 1.5 3.8c.2.2 2.6 4 6.4 5.6.9.4 1.6.6 2.2.7.9.3 1.7.2 2.4.1.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5z"/>
+          </svg>
+          +91 98765 43210
+        </p>
+
+        <!-- Email -->
+        <p class="email">
+          <span class="material-symbols-rounded gmail-icon">alternate_email</span>
+          ampics@guni.ac.in
+       </p>
+      </div>
+    </div>
+
+    <!-- Column 2: Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="#">About Institute</a>
+      <a href="#">Admissions</a>
+      <a href="Resources.html">Resources</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <!-- Column 3: Student Resources -->
+    <div class="footer-col">
+      <h3>Student Support</h3>
+      <a href="#">Academic Calendar</a>
+      <a href="#">Examination</a>
+      <a href="#">Library</a>
+      <a href="#">Downloads</a>
+      <a href="#">Help Desk</a>
+    </div>
+
+    <!-- Column 4: Social Media -->
+    <div class="footer-col">
+  <h3>Connect With Us</h3>
+      <div class="social-icons">
+
+<a href="#" class="social facebook">
+<i class="fab fa-facebook-f"></i>
+<span>Facebook</span>
+</a>
+
+<a href="https://www.instagram.com/savitrimart_dhanera"
+target="_blank"
+class="social instagram">
+<i class="fab fa-instagram"></i>
+<span>Instagram</span>
+</a>
+
+<a href="#" class="social linkedin">
+<i class="fab fa-linkedin-in"></i>
+<span>LinkedIn</span>
+</a>
+
+<a href="#" class="social youtube">
+<i class="fab fa-youtube"></i>
+<span>YouTube</span>
+</a>
+
+</div>
+
+   </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 AMPICS | Ganpat University  
+    <span>|</span>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms</a>
+  </div>
+
+</footer>
+
+<script>
+
+function toggleMenu(){
+    document.querySelector(".nav-left").classList.toggle("show");
+}
+
+</script>
+
+</body>
+</html>
